@@ -1,0 +1,87 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(13, 25, 44, 1);
+  margin-top: 120px;
+}
+
+.main_conteiner {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  height: 596px;
+  border-radius: 15px;
+  background-color: rgba(21, 38, 63, 1);
+}
+
+.foto_1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.qee {
+  font-size: 22px;
+  color: rgba(255, 255, 255, 1);
+  margin-left: 25px;
+}
+
+.p_text {
+  display: flex;
+  font-size: 18px;
+  color: rgba(139, 172, 217, 0.6);
+  margin-left: 25px;
+  margin-top: -20px;
+}
+
+.num_000 {
+  font-size: 16px;
+  color: rgba(0, 255, 248, 1);
+}
+
+.flexxxxxxx {
+  display: flex;
+  margin-left: 25px;
+  gap: 5px;
+}
+
+.flexx_mama {
+  display: flex;
+}
+
+.flfksaian {
+  display: flex;
+  margin-left: 130px;
+  gap: 5px;
+}
+
+.dayes {
+  font-size: 16px;
+  color: rgba(139, 172, 217, 1);
+}
+
+.long {
+  display: flex;
+  width: 302px;
+  height: 1px;
+  background-color: rgba(46, 64, 90, 1);
+  margin-left: 25px;
+  margin-top: 20px;
+}
+
+.flex_deda {
+  display: flex;
+  margin-left: 25px;
+  gap: 20px;
+}
+
+.crea {
+  font-size: 16px;
+  color: rgba(139, 172, 217, 1);
+}
+
+.dsjonvwonc {
+  color: rgba(255, 255, 255, 1);
+}
